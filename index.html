@@ -273,7 +273,7 @@ p,.quest b,.fb p,.story-page{text-wrap:balance}
  .listen-head .listen-btn{width:54px;height:54px}
 }
 /* قاب کوچک و کوتاه (۳۶۰×۶۴۰): بازخورد و هر چهار گزینه بدون اسکرول و بدون پوشش نوار پایین */
-@media(max-width:400px) and (max-height:720px){
+@media(max-width:400px) and (max-height:760px){
  .top-in{padding:6px}
  main{padding:8px 12px 124px}
  #view-lesson .card{padding:10px 12px}
@@ -296,6 +296,15 @@ p,.quest b,.fb p,.story-page{text-wrap:balance}
  .lesson-actions{padding:8px}
  .lesson-actions .btn{min-height:50px}
  #check-hint{font-size:12.5px;margin:0 0 5px;line-height:1.6}
+}
+/* نوار بالا در عرض کوچک: برچسب امتیاز و الماس می‌ماند، فقط «روز» زنجیره حذف می‌شود */
+@media(max-width:400px){
+ .cw{display:inline}.cw2{display:none}
+ .chip{font-size:11px;padding:0 5px;gap:2px}
+ .chip .ic{width:14px;height:14px}
+ .brand .limo-mini{width:28px;height:28px}
+ .icon-btn{width:32px;height:32px}
+ .top-in{gap:3px;padding:6px 5px}
 }
 /* دسکتاپ: ناوبری ریل کناری است و روی محتوا نمی‌نشیند */
 @media(min-width:820px){
