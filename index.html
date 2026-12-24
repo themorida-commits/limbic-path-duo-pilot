@@ -321,6 +321,71 @@ p,.quest b,.fb p,.story-page{text-wrap:balance}
 }
 body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
 body.reduced-motion .confetti{display:none}
+
+/* بازطراحی loop5: آرت تولیدی یکدست، دکمه بازی، تناسب المان */
+body{background:linear-gradient(180deg,#e8f9e3,#f4fff0 40%,#eaf7ff)}
+.gic{width:26px;height:26px;object-fit:contain;vertical-align:-6px;filter:drop-shadow(0 2px 2px rgba(0,0,0,.18))}
+.chip .gic{width:19px;height:19px}.chip{padding-inline:8px;font-size:13px}.brand-name{display:none}@media(min-width:700px){.brand-name{display:inline}}
+.nav button .gic{width:34px;height:34px;display:block;margin:0 auto 2px}
+.nav button{font-size:13px;font-weight:800}
+.nav button.on{background:#e6ffd9;border-radius:16px}
+.limo-img{object-fit:contain;filter:drop-shadow(0 6px 8px rgba(0,0,0,.18));animation:limoBob 2.6s ease-in-out infinite}
+.limo-mini{width:40px;height:40px}.limo-big{width:118px;height:118px}
+.node-limo .limo-img{width:76px;height:76px}
+#lesson-limo .limo-img,#done-limo .limo-img{width:104px;height:104px}
+@keyframes limoBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.hero{background:linear-gradient(135deg,rgba(88,204,2,.92),rgba(28,176,246,.88)),url(assets/gen/bg-garden.webp) center/cover;border-radius:28px;box-shadow:0 8px 0 rgba(70,163,2,.45),0 16px 28px rgba(0,0,0,.14)}
+.card{border-radius:24px;border:2px solid #e2f2df;box-shadow:0 5px 0 #e2f2df,0 12px 24px rgba(23,53,31,.07)}
+.btn{border-radius:18px;box-shadow:0 6px 0 rgba(0,0,0,.22);font-weight:900;transition:transform .08s,box-shadow .08s}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.22)}
+.node{box-shadow:0 7px 0 rgba(0,0,0,.20),inset 0 -6px 0 rgba(0,0,0,.12)}
+.node .gic{width:44px;height:44px}
+.node:active{transform:translateY(4px)}
+.unit{border-radius:22px;box-shadow:0 5px 0 rgba(0,0,0,.16)}
+.chip{border-radius:999px;border:2px solid #e2f2df;background:#fff;font-weight:900}
+.gen-scene{position:relative;border-radius:22px;overflow:hidden;height:210px}
+.scene-bg{width:100%;height:100%;object-fit:cover}
+.scene-limo{position:absolute;bottom:6px;inset-inline-start:14px;width:118px;height:118px;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(0,0,0,.25))}
+.scene-prop{position:absolute;bottom:16px;inset-inline-end:18px;width:84px;height:84px;object-fit:contain}
+.chest-img{width:230px;height:230px;object-fit:contain;filter:drop-shadow(0 12px 16px rgba(0,0,0,.22))}
+.chest-img.open{animation:chestPop .7s ease}
+@keyframes chestPop{0%{transform:scale(.85)}55%{transform:scale(1.12) rotate(-2deg)}100%{transform:scale(1)}}
+.league-hero{width:92px;height:92px;object-fit:contain}
+.podium{align-items:center}
+.q-ic .gic{width:42px;height:42px}
+.badge-row .gic{width:48px;height:48px}
+@media (max-width:480px){#chip-rest{display:none}.limo-mini{width:32px;height:32px}.limo-big{width:96px;height:96px}.node .gic{width:40px;height:40px}.gen-scene{height:190px}}
+@media (prefers-reduced-motion:reduce){.limo-img{animation:none}}
+section{padding-bottom:110px}.chest-img{display:block;margin:10px auto}
+/* loop6: اصلاح‌های داور — لیگ جمعی، فشرده‌سازی قاب اول، خوانایی عدد و آیکون */
+.thou{font-size:1.7em;vertical-align:3px;line-height:0}
+#chip-streak .cw2{display:inline!important}
+@media(max-width:480px){.chip{font-size:12px;padding:0 7px}.brand .limo-mini{width:38px;height:38px}}
+.nav button .gic{width:38px;height:38px}
+.league-row{padding:4px 10px;gap:10px}
+.league-row .avatar{width:40px;height:40px;font-size:16px}
+.league-row .bar{height:10px;margin-top:2px}
+.league-hero{width:52px;height:52px}
+#view-league .card{padding:12px 16px;margin:10px 0}
+.league-row{line-height:1.45;padding:3px 10px}
+.league-row .who small{display:inline;margin-inline-start:8px}
+#league-summary{margin-bottom:2px}
+.list-end{text-align:center;color:var(--muted);font-weight:900;padding:10px 0 2px}
+#view-notebook .card{padding:13px 16px;margin:12px 0}
+#view-notebook .btn{min-height:44px}
+#view-notebook .filters{margin:8px 0}
+.dots i{width:30px;height:30px;font-size:14px}
+#view-profile .card{padding:14px 16px;margin:12px 0}
+#view-profile .row{padding:6px 2px}
+.day i{width:42px;height:42px;font-size:10.5px;line-height:1.2;padding:2px}
+.day i .gic{width:26px;height:26px}
+#lesson-card{min-height:430px}
+@media(max-height:760px){#lesson-card{min-height:0}}
+.chest-img{width:200px;height:200px}
+#view-chest .card{margin-bottom:96px}
+.gen-scene{height:200px}
+@media(max-width:480px){.gen-scene{height:180px}}
+.scene-limo{width:96px;height:96px}
 </style>
 </head>
 <body>
@@ -345,7 +410,7 @@ body.reduced-motion .confetti{display:none}
    <div class="stars" id="goal-stars" aria-hidden="true"></div>
    <p id="goaltext" style="margin:6px 0"></p>
    <div class="bar" role="progressbar" aria-label="پیشرفت هدف امروز" aria-valuemin="0" aria-valuemax="20" id="goalbar-wrap"><i id="goalbar"></i></div>
-   <p class="muted" style="margin:8px 0 0">هر پاسخ درست ۲ امتیاز دارد و تمام‌کردن هر درس ۱۰ امتیاز اضافه. یک درس کوتاه برای امروز کافی است.</p>
+   <p class="muted" style="margin:8px 0 0">هر پاسخ درست ۲ امتیاز دارد. یک درس کوتاه برای امروز کافی است.</p>
   </div>
   <div class="card"><h3>مأموریت‌های امروز</h3><div id="side-quests"></div>
    <button class="btn blue" style="margin-top:12px" onclick="show('quests')">همهٔ مأموریت‌ها</button></div>
@@ -414,7 +479,7 @@ body.reduced-motion .confetti{display:none}
   <div class="bar blue" role="progressbar" aria-label="هدف همکاری کلاس" aria-valuemin="0" aria-valuemax="1000" id="coop-wrap"><i id="coop-bar"></i></div>
   <p id="coop-text" style="font-weight:800;margin:8px 0 0"></p>
  </div>
- <div class="card">این لیگ بسته و فقط برای هم‌کلاسی‌هاست. رتبه برای تشویق است، نه سقوط و تحقیر؛ هفتهٔ بعد همه با هم از نو شروع می‌کنیم و هیچ‌کس از لیگ بیرون نمی‌رود.</div>
+ <div class="card">این لیگ بسته و فقط برای هم‌کلاسی‌هاست و هدفش پیشرفت جمعی کلاس است؛ سقوط و تحقیر و بیرون‌رفتن از لیگ نداریم.</div>
 </section>
 
 <section id="view-quests" class="hidden" aria-label="مأموریت‌ها">
@@ -426,7 +491,7 @@ body.reduced-motion .confetti{display:none}
 
 <section id="view-notebook" class="hidden" aria-label="دفتر اشتباه">
  <h2>دفتر اشتباه من</h2>
- <p>مرور اشتباه همیشه رایگان و باز است؛ اشتباه یعنی مغزت دارد یاد می‌گیرد. هر مفهوم را دو بار درست مرور کنی، «یاد گرفتم» می‌شود.</p>
+ <p style="margin:4px 0">مرور اشتباه همیشه رایگان است؛ دو مرور درست یعنی «یاد گرفتم».</p>
  <div class="filters" id="nb-filters" role="group" aria-label="پالایهٔ دفتر اشتباه">
   <button class="filter-btn on" data-f="all">همه</button>
   <button class="filter-btn" data-f="todo">نیازمند مرور</button>
@@ -488,56 +553,18 @@ const ICONS={
  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
  users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1-3.5 3.5-5 6.5-5s5.5 1.5 6.5 5"/><path d="M16 5a3.5 3.5 0 0 1 0 6.5M17.5 15.3c2 .6 3.4 2 4 4.7"/>'
 };
-const icon=(n,cls)=>'<svg class="ic '+(cls||"")+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[n]+'</svg>';
+const GEN_ICON={book:'ic-book',story:'ic-book',trophy:'ic-trophy',target:'ic-target',notebook:'ic-notebook',flame:'ic-flame',gem:'ic-gem',star:'ic-star',chest:'ic-chest',ear:'ic-headphone',medal:'rw-medal',sprout:'ic-sprout',user:'ic-limo',map:'ic-book',bolt:'rw-key',refresh:'rw-crystal',shield:'rw-medal'};
+const icon=(n,cls)=>GEN_ICON[n]?'<img class="gic '+(cls||"")+'" src="assets/gen/'+GEN_ICON[n]+'.webp" alt="" aria-hidden="true" loading="lazy">':'<svg class="ic '+(cls||"")+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[n]+'</svg>';
 const iconFill=n=>'<svg class="ic" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true">'+ICONS[n]+'</svg>';
 
 /* لیمو: شخصیت SVG خودمان با پوزهای متفاوت — آرت یکدست، بدون ایموجی */
 function limo(pose,cls){
- const P={
-  wave:{eyes:'<circle cx="46" cy="58" r="4.5" fill="#17351f"/><circle cx="74" cy="58" r="4.5" fill="#17351f"/><circle cx="47.5" cy="56.5" r="1.5" fill="#fff"/><circle cx="75.5" cy="56.5" r="1.5" fill="#fff"/>',
-   mouth:'<path d="M50 72q10 9 20 0" fill="none" stroke="#17351f" stroke-width="4" stroke-linecap="round"/>',
-   arms:'<path d="M28 78q-14-4-16-18" fill="none" stroke="#e0a800" stroke-width="8" stroke-linecap="round"/><path d="M92 74q14-10 12-26" fill="none" stroke="#e0a800" stroke-width="8" stroke-linecap="round"/><circle cx="104" cy="46" r="7" fill="#ffc800"/>'},
-  cheer:{eyes:'<path d="M39 60q7-8 14 0" fill="none" stroke="#17351f" stroke-width="4.5" stroke-linecap="round"/><path d="M67 60q7-8 14 0" fill="none" stroke="#17351f" stroke-width="4.5" stroke-linecap="round"/>',
-   mouth:'<path d="M48 70q12 14 24 0q-3 13-12 13t-12-13z" fill="#8a4b12"/><path d="M53 79q7 5 14 0" fill="#ff8fa3"/>',
-   arms:'<path d="M28 76q-16-8-18-24" fill="none" stroke="#e0a800" stroke-width="8" stroke-linecap="round"/><path d="M92 76q16-8 18-24" fill="none" stroke="#e0a800" stroke-width="8" stroke-linecap="round"/><circle cx="10" cy="50" r="7" fill="#ffc800"/><circle cx="110" cy="50" r="7" fill="#ffc800"/>'},
-  think:{eyes:'<circle cx="46" cy="58" r="4.5" fill="#17351f"/><circle cx="74" cy="58" r="4.5" fill="#17351f"/><path d="M38 48q8-4 15-1M67 46q8-2 14 2" fill="none" stroke="#17351f" stroke-width="3.5" stroke-linecap="round"/>',
-   mouth:'<path d="M52 76q8-4 16 0" fill="none" stroke="#17351f" stroke-width="4" stroke-linecap="round"/>',
-   arms:'<path d="M28 80q-12 2-18-8" fill="none" stroke="#e0a800" stroke-width="8" stroke-linecap="round"/><path d="M92 80q-10 8-24 4" fill="none" stroke="#e0a800" stroke-width="8" stroke-linecap="round"/><circle cx="66" cy="84" r="7" fill="#ffc800"/><circle cx="98" cy="30" r="11" fill="#fff" stroke="#dcefe0" stroke-width="3"/><text x="98" y="37" text-anchor="middle" font-size="16" font-weight="900" fill="#1899d6">؟</text>'},
-  gentle:{eyes:'<path d="M39 58q7 6 14 0" fill="none" stroke="#17351f" stroke-width="4.5" stroke-linecap="round"/><path d="M67 58q7 6 14 0" fill="none" stroke="#17351f" stroke-width="4.5" stroke-linecap="round"/>',
-   mouth:'<path d="M51 72q9 7 18 0" fill="none" stroke="#17351f" stroke-width="4" stroke-linecap="round"/>',
-   arms:'<path d="M28 78q-10 10-4 20" fill="none" stroke="#e0a800" stroke-width="8" stroke-linecap="round"/><path d="M92 78q10 10 4 20" fill="none" stroke="#e0a800" stroke-width="8" stroke-linecap="round"/><path d="M104 34c-2-5-11-5-11 2 0 5 6 8 11 12 5-4 11-7 11-12 0-7-9-7-11-2z" fill="#ff8fa3"/>'},
-  read:{eyes:'<circle cx="46" cy="56" r="4.5" fill="#17351f"/><circle cx="74" cy="56" r="4.5" fill="#17351f"/>',
-   mouth:'<path d="M52 70q8 6 16 0" fill="none" stroke="#17351f" stroke-width="4" stroke-linecap="round"/>',
-   arms:'<path d="M30 82q-8 8 2 14M90 82q8 8-2 14" fill="none" stroke="#e0a800" stroke-width="8" stroke-linecap="round"/><path d="M60 84c-6-5-14-6-24-5v22c10-1 18 0 24 5 6-5 14-6 24-5V79c-10-1-18 0-24 5z" fill="#1cb0f6"/><path d="M60 84v22" stroke="#1899d6" stroke-width="3"/><path d="M42 86h12M42 92h12M66 86h12M66 92h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>'},
-  rest:{eyes:'<path d="M39 58q7 6 14 0" fill="none" stroke="#17351f" stroke-width="4.5" stroke-linecap="round"/><path d="M67 58q7 6 14 0" fill="none" stroke="#17351f" stroke-width="4.5" stroke-linecap="round"/>',
-   mouth:'<circle cx="60" cy="74" r="4" fill="none" stroke="#17351f" stroke-width="3.5"/>',
-   arms:'<path d="M28 80q-10 8-6 18M92 80q10 8 6 18" fill="none" stroke="#e0a800" stroke-width="8" stroke-linecap="round"/><text x="96" y="34" font-size="17" font-weight="900" fill="#1899d6">Z</text><text x="106" y="22" font-size="13" font-weight="900" fill="#1899d6">Z</text>'}
- }[pose]||{};
- return '<svg class="'+(cls||"")+'" viewBox="0 0 120 120" role="img" aria-label="لیمو">'
-  +'<ellipse cx="60" cy="112" rx="30" ry="5" fill="rgba(0,0,0,.10)"/>'
-  +'<path d="M44 106h12M64 106h12" stroke="#e0a800" stroke-width="8" stroke-linecap="round"/>'
-  +(P.arms||"")
-  +'<path d="M60 18c24 0 38 18 38 42S84 104 60 104 22 84 22 60s14-42 38-42z" fill="#ffd93b"/>'
-  +'<path d="M60 18c24 0 38 18 38 42S84 104 60 104c14-6 24-24 24-44S74 24 60 18z" fill="#ffc800" opacity=".55"/>'
-  +'<ellipse cx="42" cy="42" rx="10" ry="16" fill="#fff" opacity=".35" transform="rotate(-18 42 42)"/>'
-  +'<path d="M60 18c0-8 6-13 15-14-1 9-6 14-15 14z" fill="#58cc02"/><path d="M60 18c-1-6-6-10-13-11 1 8 5 12 13 11z" fill="#46a302"/>'
-  +'<circle cx="36" cy="70" r="7" fill="#ffb3c1" opacity=".8"/><circle cx="84" cy="70" r="7" fill="#ffb3c1" opacity=".8"/>'
-  +(P.eyes||"")+(P.mouth||"")+'</svg>';
+ const M={wave:'limo-wave',cheer:'limo-celebrate',think:'limo-think',gentle:'limo-cheer',read:'limo-read',rest:'limo-jump'};
+ return '<img class="limo-img '+(cls||"")+'" src="assets/gen/'+(M[pose]||'limo-wave')+'.webp" alt="لیمو" loading="lazy">';
 }
 function chestSVG(open){
- const coins=open?'<g><circle cx="72" cy="66" r="11" fill="#ffc800" stroke="#e0a800" stroke-width="3"/><circle cx="100" cy="54" r="13" fill="#ffd93b" stroke="#e0a800" stroke-width="3"/><circle cx="128" cy="66" r="11" fill="#ffc800" stroke="#e0a800" stroke-width="3"/><path d="M100 22l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" fill="#ffc800" stroke="#e0a800" stroke-width="2"/><path d="M58 34l7-8 7 8-7 12z" fill="#1cb0f6"/><path d="M136 30l7-8 7 8-7 12z" fill="#58cc02"/><circle cx="46" cy="52" r="4" fill="#a560e8"/><circle cx="156" cy="48" r="4" fill="#ff8fa3"/></g>':"";
- return '<svg class="chest-svg'+(open?" open":"")+'" viewBox="0 0 200 186" role="img" aria-label="صندوق جایزه">'
- +'<ellipse cx="100" cy="172" rx="66" ry="8" fill="rgba(0,0,0,.10)"/>'
- +(open?'<ellipse cx="100" cy="84" rx="70" ry="15" fill="#5c3a14"/>':"")
- +coins
- +'<g class="lid"><path d="M28 84c0-28 32-46 72-46s72 18 72 46z" fill="#b06a2c"/><path d="M28 84c0-28 32-46 72-46v46z" fill="#c97e3d"/><rect x="90" y="38" width="20" height="46" fill="#ffc800"/><rect x="28" y="78" width="144" height="8" fill="#8a4f1c"/></g>'
- +'<rect x="28" y="84" width="144" height="78" rx="10" fill="#a05e24"/><rect x="28" y="84" width="72" height="78" rx="10" fill="#b06a2c"/>'
- +'<rect x="90" y="84" width="20" height="78" fill="#e0a800"/>'
- +(open?'<circle cx="30" cy="84" r="8" fill="#ffc800" stroke="#8a6400" stroke-width="3"/><rect x="84" y="96" width="32" height="30" rx="8" fill="#ffd93b" stroke="#e0a800" stroke-width="4"/><path d="M92 111l6 6 11-12" fill="none" stroke="#2f7d00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
-       :'<rect x="84" y="76" width="32" height="36" rx="8" fill="#ffc800" stroke="#e0a800" stroke-width="4"/><circle cx="100" cy="92" r="6" fill="#8a6400"/><rect x="97" y="92" width="6" height="12" rx="3" fill="#8a6400"/>')
- +'</svg>';
+ return '<img class="chest-img'+(open?' open':'')+'" src="assets/gen/'+(open?'rw-chest':'rw-chest-closed')+'.webp" alt="'+(open?'صندوق بازشده':'صندوق بسته')+'">';
 }
-
 
 /* مسیر: سه بخش کتاب درسی، گره‌های متنوع */
 const NODE_TYPES={
@@ -616,13 +643,8 @@ const BANK={
    why:"آب و نور خورشید دو نیاز اصلی گیاه‌اند."}}
 };
 function storyScene(key){
- const sky='<rect width="640" height="240" fill="#dff4ff"/><circle cx="560" cy="44" r="26" fill="#ffd93b"/><ellipse cx="110" cy="46" rx="52" ry="17" fill="#fff"/><ellipse cx="430" cy="34" rx="42" ry="14" fill="#fff"/><rect y="188" width="640" height="52" fill="#bfe8c4"/>';
- const scenes={
- story1:sky+'<rect x="120" y="86" width="300" height="106" rx="10" fill="#fff3d6" stroke="#e0a800" stroke-width="5"/><path d="M104 92l34-44h264l34 44z" fill="#ff8fa3"/><path d="M138 48l22 44M206 48l14 44M274 48v44M342 48l-14 44M402 48l-22 44" stroke="#fff" stroke-width="12"/><rect x="150" y="116" width="240" height="34" rx="8" fill="#fff"/><text x="270" y="141" text-anchor="middle" font-size="24" font-weight="900" fill="#17351f">مداد، بسته‌ای ۱۰ تا</text><g><rect x="176" y="156" width="16" height="34" fill="#1cb0f6"/><rect x="198" y="156" width="16" height="34" fill="#ffc800"/><rect x="220" y="156" width="16" height="34" fill="#58cc02"/><rect x="330" y="156" width="16" height="34" fill="#a560e8"/><rect x="352" y="156" width="16" height="34" fill="#ff9600"/></g>',
- story2:sky+'<rect x="150" y="160" width="340" height="16" rx="8" fill="#b06a2c"/><rect x="190" y="176" width="18" height="34" fill="#8a4f1c"/><rect x="432" y="176" width="18" height="34" fill="#8a4f1c"/><ellipse cx="320" cy="160" rx="128" ry="20" fill="#fff" stroke="#dcefe0" stroke-width="4"/><path d="M222 158v-52a98 26 0 0 1 196 0v52a98 22 0 0 1-196 0z" fill="#ffb3c1"/><path d="M222 122a98 24 0 0 0 196 0v-16a98 26 0 0 1-196 0z" fill="#fff"/><g stroke="#e86aa8" stroke-width="4"><path d="M320 84v72M252 96l34 60M388 96l-34 60M228 126h184"/></g><g fill="#ff4b4b"><circle cx="270" cy="92" r="9"/><circle cx="320" cy="82" r="9"/><circle cx="370" cy="92" r="9"/></g><g stroke="#ffc800" stroke-width="5" stroke-linecap="round"><path d="M292 66v-18M320 62V42M348 66V48"/></g><g fill="#ff9600"><circle cx="292" cy="42" r="6"/><circle cx="320" cy="36" r="6"/><circle cx="348" cy="42" r="6"/></g>',
- story3:sky+'<circle cx="90" cy="52" r="30" fill="#ffd93b"/><g stroke="#ffc800" stroke-width="6" stroke-linecap="round"><path d="M90 8v14M46 52H32M134 52h-14M60 22l9 9M120 22l-9 9"/></g><g><path d="M170 150h110l-14 58H184z" fill="#e07f00"/><rect x="160" y="134" width="130" height="22" rx="8" fill="#b06a2c"/><path d="M225 134c0-34-8-52-30-68M225 134c2-40 16-58 40-72M225 134V74" stroke="#46a302" stroke-width="8" fill="none" stroke-linecap="round"/><ellipse cx="188" cy="62" rx="26" ry="14" fill="#58cc02" transform="rotate(-28 188 62)"/><ellipse cx="268" cy="58" rx="26" ry="14" fill="#58cc02" transform="rotate(24 268 58)"/><circle cx="225" cy="66" r="15" fill="#ff8fa3"/></g><g opacity=".75"><path d="M390 158h92l-12 50h-68z" fill="#c97e3d"/><rect x="382" y="144" width="108" height="20" rx="8" fill="#a05e24"/><path d="M436 144c-4-26-18-34-34-40M436 144c6-24 20-30 36-34" stroke="#7a9a6d" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="398" cy="102" rx="20" ry="10" fill="#a9c79b" transform="rotate(24 398 102)"/><ellipse cx="474" cy="108" rx="20" ry="10" fill="#a9c79b" transform="rotate(-20 474 108)"/></g>'
- };
- return '<div class="story-scene" aria-hidden="true"><svg viewBox="0 0 640 240" role="img">'+(scenes[key]||sky)+'</svg></div>';
+ const bg=key==='story2'?'bg-cake':key==='story3'?'bg-garden':'bg-market';
+ return '<div class="story-scene gen-scene" aria-hidden="true"><img class="scene-bg" src="assets/gen/'+bg+'.webp" alt=""><img class="scene-limo" src="assets/gen/limo-read.webp" alt=""></div>';
 }
 const STORIES={
  story1:{title:"داستان: بازار عددها",pages:[
@@ -672,7 +694,7 @@ const NAV=[["path","map","مسیر"],["league","trophy","لیگ"],["quests","tar
 $("main-nav").innerHTML=NAV.map(n=>'<button data-v="'+n[0]+'" onclick="show(\''+n[0]+'\')">'+icon(n[1])+n[2]+'</button>').join("");
 function show(v){["path","lesson","done","chest","league","quests","notebook","profile"].forEach(x=>$("view-"+x).classList.toggle("hidden",x!==v));
  document.querySelectorAll(".nav button").forEach(b=>{b.classList.toggle("on",b.dataset.v===v);b.setAttribute("aria-current",b.dataset.v===v?"page":"false")});
- $("main-nav").style.display=["lesson","done","chest"].includes(v)?"none":"flex";window.scrollTo(0,0);render();updateScrollHint()}
+ $("main-nav").style.display=["lesson","done","chest"].includes(v)?"none":"flex";window.scrollTo(0,0);render();updateScrollHint();}
 
 let curView="path";
 const _show=show;show=function(v){curView=v;_show(v)};
@@ -682,7 +704,7 @@ function updateScrollHint(){}
 function starsHTML(on,total){let h="";for(let i=0;i<total;i++)h+=iconFill("star").replace('class="ic"','class="ic'+(i<on?" on":"")+'"');return h}
 function renderHeader(){
  $("brand-limo").innerHTML=limo("wave","limo-mini");
- $("chip-streak").innerHTML=icon("flame")+" "+fa(S.streak)+' <span class="cw3">روز زنجیره</span><span class="cw2">روز</span>';
+ $("chip-streak").innerHTML=icon("flame")+" "+fa(S.streak)+' <span class="cw2">روز زنجیره</span>';
  $("chip-xp").innerHTML=icon("star")+" "+hlNum(fa(S.xp))+' <span class="cw">امتیاز</span>';
  $("chip-gems").innerHTML=icon("gem")+" "+hlNum(fa(S.gems))+' <span class="cw">الماس</span>';
  $("chip-rest").innerHTML=icon("shield")+" استراحت "+fa(S.rest);
@@ -727,23 +749,20 @@ const MATES=[["نیلوفر",150,"#a560e8"],["سارا",135,"#1cb0f6"],["تو",n
 function leagueData(){return MATES.map(m=>({name:m[0],xp:m[0]==="تو"?S.xp:m[1],color:m[2],me:m[0]==="تو"})).sort((a,b)=>b.xp-a.xp)}
 function renderLeague(){
  const data=leagueData(),myRank=data.findIndex(m=>m.me)+1,max=data[0].xp;
- $("league-summary").innerHTML="رتبهٔ تو: نفر <b>"+fa(myRank)+"</b> از "+fa(data.length)+" هم‌کلاسی • تا پایان هفته ۳ روز مانده است. هدف مشترک ما: با هم به "+hlNum("۱٬۰۰۰")+" امتیاز برسیم.";
- const podOrder=[data[0],data[1],data[2]],heights=[70,50,38],medals=["نفر اول","نفر دوم","نفر سوم"];
- $("podium").innerHTML=podOrder.map((m,i)=>'<div class="pod"><div class="avatar'+(m.me?" me":"")+'" style="background:'+m.color+'">'+m.name[0]+'</div>'
-  +'<div style="font-weight:900">'+m.name+'</div><div class="muted">'+fa(m.xp)+' امتیاز</div>'
-  +'<div class="stand" style="height:'+heights[i]+'px;background:'+["#ffc800","#d7e5d7","#e8c39a"][i]+'">'+fa(i+1)+'</div>'
-  +'<div class="muted">'+medals[i]+'</div></div>').join("");
- $("league").innerHTML=data.map((m,i)=>'<div class="league-row'+(m.me?" me":"")+'"><span class="rank">'+fa(i+1)+'</span>'
+ $("league-summary").innerHTML="با هم به "+hlNum("۱٬۰۰۰")+" امتیاز برسیم؛ هر قدم تو به تیم کمک می‌کند.";
+ $("podium").innerHTML='<img class="league-hero" src="assets/gen/limo-cheer.webp" alt="">';
+ const ordered=[...data.filter(m=>m.me),...data.filter(m=>!m.me).sort((a,b)=>a.name.localeCompare(b.name,"fa"))];
+ $("league").innerHTML=ordered.map(m=>'<div class="league-row'+(m.me?" me":"")+'">'
   +'<span class="avatar'+(m.me?" me":"")+'" style="background:'+m.color+'">'+m.name[0]+'</span>'
-  +'<span class="who">'+m.name+(m.me?" (خودت)":"")+'<small>'+fa(m.xp)+' امتیاز این هفته</small>'
+  +'<span class="who">'+m.name+(m.me?" (خودت)":"")+'<small>سهم در هدف کلاس: '+fa(m.xp)+' امتیاز</small>'
   +'<span class="bar'+(m.me?"":" blue")+'" style="display:block"><i style="width:'+Math.round(m.xp/max*100)+'%"></i></span></span>'
-  +'<span class="medal-slot">'+(i<3?icon("medal"):"")+'</span>' +'</div>').join("");
+  +'</div>').join("")+'<div class="list-end">پایان فهرست کلاس ما</div>';
  const coop=Math.min(1000,data.reduce((a,m)=>a+m.xp,0));
  $("coop-bar").style.width=(coop/1000*100)+"%";$("coop-wrap").setAttribute("aria-valuenow",coop);
  $("coop-text").innerHTML="کل کلاس تا امروز "+hlNum(fa(coop))+" از "+hlNum("۱٬۰۰۰")+" امتیاز گرفته است؛ "+hlNum(fa(1000-coop))+" امتیاز دیگر تا برچسب تیم ستاره مانده است.";
- const lg=$("league");if(lg&&!lg.querySelector(".league-scale"))lg.insertAdjacentHTML("beforeend",'<div class="league-scale"><span>مقیاس نوارها: از ۰</span><span>تا امتیاز نفر اول: '+fa(max)+'</span></div>');
- $("side-league").innerHTML=data.slice(0,3).map((m,i)=>'<div class="row"><span>'+fa(i+1)+". "+m.name+(m.me?" (خودت)":"")+'</span><span>'+fa(m.xp)+' امتیاز</span></div>').join("")
-  +'<div class="row"><span>رتبهٔ تو</span><span>نفر '+fa(myRank)+' از '+fa(data.length)+'</span></div>';
+ const lg=$("league");if(lg&&!lg.querySelector(".league-scale"))lg.insertAdjacentHTML("beforeend",'<div class="league-scale"><span>مقیاس نوارها: از ۰</span><span>تا بیشترین سهم: '+fa(max)+'</span></div>');
+ $("side-league").innerHTML='<div class="row"><span>سهم تو در هدف کلاس</span><span>'+fa(S.xp)+' امتیاز</span></div>'
+  +'<div class="row"><span>هدف مشترک کلاس</span><span>'+hlNum("۱٬۰۰۰")+' امتیاز</span></div>';
 }
 
 /* مأموریت‌ها: پیشرفت و جایزهٔ شفاف */
@@ -758,7 +777,7 @@ function questHTML(q){
  const done=q.now>=q.goal,claimed=!!S.claimed[q.id];
  return '<div class="quest"><span class="q-ic">'+icon(q.icon)+'</span><div class="q-body"><b>'+hlNum(q.t)+'</b>'
   +'<div class="bar" role="progressbar" aria-label="'+q.t+'" aria-valuemin="0" aria-valuemax="'+q.goal+'" aria-valuenow="'+q.now+'"><i style="width:'+(q.now/q.goal*100)+'%"></i></div>'
-  +'<span class="muted">'+hlNum(fa(q.now))+" از "+hlNum(fa(q.goal))+" • جایزه: "+fa(q.reward)+" "+q.unit+'</span></div>'
+  +'<span class="muted">'+hlNum(fa(q.now))+" از "+hlNum(fa(q.goal))+'</span></div>'
   +(claimed?'<span class="chip">'+icon("check")+' جایزه را گرفتی</span>'
     :'<span class="chip">'+fa(q.reward)+" "+q.unit+'</span>')+'</div>';
 }
@@ -801,7 +820,7 @@ function renderNotebook(){
    +'<div class="btn-row" style="margin-top:10px">'
    +'<button class="btn ghost" onclick="document.getElementById(\'reveal-'+i+'\').classList.toggle(\'hidden\')">پاسخ را نشان بده</button>'
    +'<button class="btn blue" onclick="reviewMistake('+i+')">دوباره تمرین کن — رایگان</button></div></div>';
- }).join("");
+ }).join("")+'<div class="list-end">پایان دفتر اشتباه</div>';
 }
 
 /* پروفایل: تقویم زنجیره، آمار کودک‌فهم، برچسب، تنظیم */
@@ -813,8 +832,8 @@ function renderProfile(){
  const days=["شنبه","یکشنبه","دوشنبه","سه‌شنبه","چهارشنبه","پنجشنبه","جمعه"];
  $("week").innerHTML=days.map((d,i)=>{
   const st=i<S.streak?"done":i===S.streak?"today":i===S.streak+1?"rest":"future";
-  const mark=i<S.streak?icon("check"):i===S.streak?icon("sun"):i===S.streak+1?icon("shield"):"·";
-  const lab=i<S.streak?"انجام شد":i===S.streak?"امروز":i===S.streak+1?"استراحت":"هنوز نیامده";
+  const mark=i<S.streak?icon("check"):i===S.streak?"امروز":i===S.streak+1?"استراحت":"·";
+  const lab=i<S.streak?"انجام شد":i===S.streak?"":i===S.streak+1?"":"هنوز نیامده";
   return '<div class="day '+st+'"><i>'+mark+'</i>'+d+'<span class="dlabel">'+lab+'</span></div>'}).join("")
   +'<div class="week-legend" style="grid-column:1/-1">'
   +'<span><i style="background:var(--green)"></i>انجام شد</span>'
@@ -896,7 +915,7 @@ function drawQ(){
  const btn=$("checkbtn");btn.disabled=true;btn.onclick=checkAnswer;$("check-hint").classList.remove("hidden");
  if(it.story){
   const st=STORIES[it.story];
-  $("lesson-limo").innerHTML=limo("read","limo-mid");
+  $("lesson-limo").innerHTML="";
   $("ltag").className="tag";$("ltag").innerHTML=icon("story")+" "+st.title;
   $("lq").textContent="داستان را با لیمو بخوان";
   $("lbody").innerHTML=storyScene(it.story)+st.pages.map(p=>'<p class="story-page">'+hlNum(p)+"</p>").join("");
@@ -1134,7 +1153,7 @@ function openChest(node){
   btn.onclick=()=>{
    S.chests[chestNode.id]=true;S.gems+=5;S.xp+=10;S.today+=10;
    if(!S.done.includes(chestNode.id))S.done.push(chestNode.id);
-   save();sfx("chest");
+   save();sfx("chest");if(window.LimbicFX){const r=$("chest-art").getBoundingClientRect();LimbicFX.burst(r.left+r.width/2,r.top+r.height/2)}
    $("chest-contents").innerHTML=
     '<div class="reward-line"><span>'+icon("check")+' الماس</span><span>۵ الماس گرفتی</span></div>'
     +'<div class="reward-line"><span>'+icon("check")+' امتیاز تجربه</span><span>۱۰ امتیاز گرفتی</span></div>'
@@ -1148,5 +1167,5 @@ render();
 if(window.innerHeight<760){const c=document.querySelector('.node.current');if(c)window.scrollTo(0,Math.max(0,c.getBoundingClientRect().top+window.scrollY-window.innerHeight*0.45))}
 updateScrollHint();
 </script>
-</body>
+<script src="assets/vendor/pixi.min.js" defer></script><script src="assets/fx-pixi.js" defer></script></body>
 </html>
