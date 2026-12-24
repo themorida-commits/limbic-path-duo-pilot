@@ -386,6 +386,8 @@ section{padding-bottom:110px}.chest-img{display:block;margin:10px auto}
 .gen-scene{height:200px}
 @media(max-width:480px){.gen-scene{height:180px}}
 .scene-limo{width:96px;height:96px}
+.fb .limo-mid{width:56px;height:56px}
+@media(max-height:780px){.league-hero{display:none}}
 </style>
 </head>
 <body>
@@ -930,6 +932,7 @@ function drawQ(){
  $("ltag").innerHTML=icon(it.remedial?"heart":/مرور|دفتر/.test(it.tag)?"refresh":"book")+" "+(it.remedial?"مرور همین مفهوم، با هم":it.tag);
  $("lq").innerHTML=hlNum(q.q);
  btn.textContent="بررسی کن";
+ $("check-hint").textContent=q.type==="match"?"هر عدد را با خواندنش جفت کن، بعد «بررسی کن» روشن می‌شود.":q.type==="order"?"همهٔ عددها را به ترتیب بچین، بعد «بررسی کن» روشن می‌شود.":"اول پاسخت را انتخاب کن، بعد «بررسی کن» روشن می‌شود.";
  ({choice:drawChoice,fill:drawChoice,listen:drawListen,match:drawMatch,order:drawOrder}[q.type])(q);
 }
 let sel=-1,matchState=null,orderState=null;
